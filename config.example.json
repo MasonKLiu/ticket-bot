@@ -1,0 +1,34 @@
+{
+  "task_name": "Demo Concert Ticket Assistant",
+  "adapter": "mock_site",
+  "target_url": "http://127.0.0.1:8765/",
+  "driver": "auto",
+  "headless": false,
+  "user_data_dir": "",
+  "sale_start_time": "",
+  "poll_interval_ms": 1000,
+  "max_wait_seconds": 300,
+  "preferences": {
+    "event_keyword": "2026 台北小巨蛋巡迴演唱會",
+    "preferred_zones": ["VIP 特區", "A 區搖滾站席", "B 區看台"],
+    "quantity": 2,
+    "buyer_name": "王小明",
+    "buyer_email": "demo@example.com",
+    "buyer_phone": "0912345678",
+    "agree_terms": true
+  },
+  "selectors": {
+    "sold_out_indicator": ".sold-out-banner",
+    "not_open_indicator": ".countdown-banner",
+    "zone_select": "#zone-select",
+    "quantity_select": "#qty-select",
+    "buyer_name_input": "#buyer-name",
+    "buyer_email_input": "#buyer-email",
+    "buyer_phone_input": "#buyer-phone",
+    "agree_checkbox": "#agree-terms",
+    "submit_button": "#submit-order",
+    "captcha_indicator": "#captcha-box, .g-recaptcha, .h-captcha, iframe[src*='turnstile']",
+    "login_indicator": "#login-required, form[action*='login']",
+    "payment_indicator": "#payment-section, .checkout-payment"
+  }
+}
