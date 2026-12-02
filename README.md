@@ -1,5 +1,8 @@
 # Ticket Bot — 通用可擴充自動搶票輔助機器人
 
+[![CI](https://github.com/MasonKLiu/ticket-bot/actions/workflows/ci.yml/badge.svg)](https://github.com/MasonKLiu/ticket-bot/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 一套採用 **Human-in-the-Loop（人工接手）** 設計的通用自動搶票輔助工具，內建：
 - **開賣倒數與餘票監控引擎**（內建最低 500ms 輪詢間隔保護）
 - **可擴充 Site Adapter 插件介面**（內建 `mock_site` 與 `generic_css`）
@@ -70,3 +73,7 @@ python -m ticket_bot.cli list-adapters
 cd g:\Mason\Tools\ticket-bot
 python -m unittest discover -s tests -v
 ```
+
+## 授權條款
+
+本專案採用 [MIT License](LICENSE) 釋出。
